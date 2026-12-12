@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 30" fill="none" stroke="#a12b30" stroke-width="2.1" stroke-linejoin="miter" id="gold">
+<style>
+ :target{stroke:#f2c573}
+ :target [fill]{fill:#f2c573}
+</style>
+<path d="M0 15h15l8-8 8 8-8 8-8-8m66 0-8-8-8 8 8 8 8-8h15M31 15l7-7h4l6-6 6 6h4l7 7-7 7h-4l-6 6-6-6h-4Z"/>
+<path d="m41 15 7-7 7 7-7 7Zm-21 0 3-3 3 3-3 3zm50 0 3-3 3 3-3 3z" fill="#a12b30" stroke="none"/>
+<path d="M12 10l-5 5 5 5m72-10 5 5-5 5M33 3l4 4m26-4-4 4M33 27l4-4m26 4-4-4"/>
+</svg>

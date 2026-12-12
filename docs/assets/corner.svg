@@ -1,0 +1,9 @@
+<svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" fill="#f2c573">
+  <path d="M1 57V1h56" stroke="currentColor" style="color:#f2c573" fill="none" stroke-opacity=".65"/>
+  <path d="M51 1l5-1 6 1-6 1zM1 51l1 5-1 6-1-6z"/>
+  <g id="vine">
+    <path d="M4 28C5 6 22 0 33 8c5 4 9 10 16 6-6 7-14 1-18-2C20 4 9 11 4 28Z"/>
+    <path d="M24 13c6-1 11 10 20 6-9 7-15-6-20-4-3 1-1 5 2 4-5 4-10-4-2-6ZM48 15c-7-2-3-10-9-11 7-1 6 7 9 11ZM47 14c-2-6 2-9 5-9-4 3-1 6-5 9Z"/>
+  </g>
+  <use href="#vine" transform="matrix(0 1 1 0 0 0)"/>
+</svg>
