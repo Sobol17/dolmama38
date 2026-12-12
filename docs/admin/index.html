@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ru" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#121212">
+  <meta name="robots" content="noindex,nofollow">
+  <title>Заказы · Долмама 38</title>
+  <base href="../">
+  <script>try { if(localStorage.getItem('dolmama-theme')==='light') document.documentElement.dataset.theme='light' }catch{}</script>
+  <link rel="icon" href="assets/fruit.svg#gold">
+  <link rel="preload" as="font" type="font/woff2" href="assets/jost-700.woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="panel.css">
+</head>
+<body>
+<header class="bar">
+  <div class="frame bar-content">
+    <a class="brand" href="admin/" aria-label="Долмама 38, управление"><img src="assets/fruit.svg" alt="" width="36" height="38">Долмама<sup>38</sup></a>
+    <nav aria-label="Управление">
+      <a href="admin/#orders" data-view="orders"><span data-icon="ticket"></span>Заказы</a>
+      <a href="admin/#menu" data-view="menu"><span data-icon="book"></span>Меню</a>
+      <a href="admin/#archive" data-view="archive"><span data-icon="history"></span>Архив</a>
+    </nav>
+    <div class="bar-end">
+      <a class="shop" href="./"><span data-icon="shop"></span>Витрина</a>
+      <button class="theme-toggle" data-do="theme" aria-label="Включить светлую тему"><span data-icon="sun"></span><span data-icon="moon"></span></button>
+    </div>
+  </div>
+</header>
+<main class="frame">
+  <div class="title-row">
+    <div class="heading"><h1>Заказы</h1><img class="ornament" alt="" src="assets/ornament.svg"></div>
+    <div class="tools">
+      <label class="search"><span data-icon="search"></span><input id="find" type="search" aria-label="Поиск" placeholder="Номер или имя" autocomplete="off"><button type="button" data-do="clear" hidden aria-label="Очистить поиск"><span data-icon="x"></span></button></label>
+      <button class="circle" data-do="search" aria-label="Открыть поиск"><span data-icon="search"></span></button>
+      <button class="primary" data-do="sample" aria-label="Тестовый заказ"><span data-icon="plus"></span><span class="long">Тестовый заказ</span><span class="short">Демо-заказ</span></button>
+      <button class="primary" data-do="add" aria-label="Добавить блюдо" hidden><span data-icon="plus"></span><span class="long">Добавить блюдо</span><span class="short">Блюдо</span></button>
+    </div>
+  </div>
+  <div id="warning" role="alert" hidden></div>
+  <section id="queue" aria-label="Очередь заказов">
+    <div id="stages"></div>
+    <div id="board" aria-live="polite"></div>
+  </section>
+  <section id="editor" aria-label="Управление меню" hidden>
+    <aside>
+      <div class="section-title">
+        <h2>Категории</h2>
+        <button data-do="category" aria-label="Добавить категорию" title="Добавить категорию">
+          <span data-icon="plus"></span><span class="category-label">Категория</span>
+        </button>
+      </div>
+      <div id="categories"></div>
+    </aside>
+    <div id="list"></div>
+  </section>
+</main>
+<dialog id="modal" aria-labelledby="sheetTitle"><div id="sheet"></div></dialog>
+<div id="toast" role="status" hidden></div>
+<!--menu-data-->
+<script src="ui.js"></script>
+<script type="module" src="boot.js"></script>
+</body>
+</html>
