@@ -45,9 +45,8 @@ svg{width:22px;height:22px}
 .site-head,.menu-top,.find,.search,.card-end,.line,.row,.pair,.total,.step,.sheet-head,.actions,.cart-line{display:flex;align-items:center}
 .site-head,.card-end,.line,.row,.total{justify-content:space-between}
 .site-head{min-height:clamp(70px,13vw,84px);gap:clamp(7px,2.4vw,16px)}
-.brand{font-weight:700;font-size:clamp(23px,6.3vw,34px);line-height:1;display:inline-flex;align-items:center;color:var(--accent);letter-spacing:-.04em;white-space:nowrap}
+.brand{font-weight:400;font-size:clamp(23px,6.3vw,34px);line-height:1;display:inline-flex;align-items:center;color:var(--accent);letter-spacing:-.04em;white-space:nowrap}
 .brand img{width:clamp(34px,8.7vw,44px);height:auto;margin-right:7px}
-.brand sup{align-self:flex-start;margin:5px 0 0 3px;font-size:.48em;letter-spacing:-.05em}
 .cafe-loc{margin-left:auto;display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;white-space:nowrap;color:var(--accent);font-weight:700;font-size:clamp(14px,3.8vw,16px);letter-spacing:-.015em}
 .cafe-loc svg{width:20px;height:20px}
 .theme-toggle{flex:0 0 42px;height:42px;border-radius:50%;background:var(--surface);color:var(--accent);position:relative}

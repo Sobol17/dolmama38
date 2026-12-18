@@ -339,7 +339,7 @@ function navigate(){
   version++
   if(modal.open)hide()
   $('h1').textContent=pages[view]
-  document.title=pages[view]+' · Долмама 38'
+  document.title=pages[view]+' · Долмама'
   $$('nav a').forEach(el=>{if(el.dataset.view===view)el.setAttribute('aria-current','page');else el.removeAttribute('aria-current')})
   $('#queue').hidden=view==='menu'
   $('#editor').hidden=view!=='menu'
