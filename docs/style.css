@@ -181,10 +181,8 @@ html:not([data-pointer]) .search:focus-within{outline:2px solid var(--focus);out
 .tabs{position:fixed;z-index:6;bottom:0;left:50%;transform:translateX(-50%);width:min(640px,100%);display:grid;grid-template-columns:repeat(5,minmax(0,1fr));padding:7px 5px calc(7px + var(--bottom));background:var(--nav);box-shadow:0 -6px 24px #0001;backdrop-filter:blur(16px)}
 .tabs button{position:relative;color:var(--tab);min-width:0;min-height:54px;font-size:clamp(12px,3.25vw,15px);letter-spacing:-.02em;font-weight:400;gap:4px;flex:1;flex-direction:column}
 .tabs svg{width:25px;height:25px}
-.tabs .active,.tabs .full{color:var(--accent);font-weight:700}
+.tabs .active{color:var(--accent);font-weight:700}
 .bag-wrap{position:relative}
-.tabs .cart-button{color:var(--accent);font-weight:700}
-.tabs .cart-button svg{stroke-width:2}
 #cartText{white-space:nowrap;max-width:100%;font-variant-numeric:tabular-nums}
 #badge{font-size:.76rem;line-height:19px;min-width:19px;padding:0 3px;color:var(--on-accent);background:var(--accent);border-radius:16px;position:absolute;top:-5px;left:15px;font-weight:700}
 footer{margin-top:38px;padding:24px 0 28px;border-top:1px solid var(--line)}
@@ -356,7 +354,8 @@ input[type=radio],input[type=checkbox]{width:21px;height:21px;accent-color:var(-
  .primary:hover{background:var(--accent-hover)}
  .cream:hover{background:var(--hero-hover)}
  #cats button:not([aria-pressed=true]):hover{background:var(--hover-soft)}
- .fave:hover,.tabs button:hover,.contacts a:hover{color:var(--accent)}
+ .tabs button:not(.active):hover{color:var(--ink)}
+ .fave:hover,.contacts a:hover{color:var(--accent)}
 }
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 .menu-top.favorites .ornament{display:none}
